@@ -1,0 +1,5 @@
+.env
+spimex_excel_files/
+venv/
+.idea
+__pycache__
